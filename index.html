@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gym 100</title>
+  <meta name="theme-color" content="#1a1d21">
+  <!-- Diese Zeilen braucht das iPhone für den Home-Bildschirm -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Gym 100">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Hier setzt js/app.js den jeweils geöffneten Bildschirm ein -->
+  <main id="inhalt"></main>
+
+  <nav class="leiste" aria-label="Hauptnavigation">
+    <a href="#start" data-bereich="start">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" opacity=".35"/><path d="M12 3.5a8.5 8.5 0 1 1-8.5 8.5"/></svg>
+      Start
+    </a>
+    <a href="#plan" data-bereich="plan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>
+      Plan
+    </a>
+    <a href="#training" data-bereich="training">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12h8M5.5 6.5v11M8 5v14M16 5v14M18.5 6.5v11M3 10v4M21 10v4"/></svg>
+      Training
+    </a>
+    <a href="#fotos" data-bereich="fotos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.5L9 5.5h6L16.5 8H20v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>
+      Fotos
+    </a>
+  </nav>
+
+  <div id="meldung" class="meldung" role="status" hidden></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
